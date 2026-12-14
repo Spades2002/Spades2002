@@ -5,8 +5,8 @@
 ## 📌 About Me
 - 🤖 Robotics and AI MSc graduate from Queen Mary University of London, with a BEng in Robotics, Mechatronics and Control Engineering from Loughborough University.
 - 🖐️ My MSc project was a photoelastic tactile sensor for a robotic palm, in collaboration with Shadow Robotics, using machine learning to estimate contact force and position.
-- 🚀 Vice Lead and Electrical Team Lead on a student Mars rover that placed 3rd at the UKSEDS Olympus Rover Trials.
-- 🏥 Most interested in medical robotics and healthcare applications.
+- 🚀 Vice Lead and Electrical Team Lead on a student Mars rover that placed 3rd at the UKSEDS Olympus Rover Trials 2025/2026.
+- 🏥 Most interested in medical robotics and control engineering.
 - ⚡ I prototype quickly by vibe coding with AI, and put my own time into the hardware, the testing and the ideas behind each build.
 - 🌐 [staines-rajith.com](https://staines-rajith.com)
 
